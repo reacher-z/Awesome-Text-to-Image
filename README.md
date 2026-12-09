@@ -141,6 +141,7 @@ A number of studies have been conducted on text-to-image synthesis techniques th
 [<u><🎯Back to Top></u>](#head-content)
 
 * <span id="head-si"> **Specific Issues🤔**  </span>
+    * (COLM 2026) [💬 Human Preferences] **RewardHarness: Self-Evolving Agentic Post-Training**, Yuxuan Zhang et al. [[Paper](https://arxiv.org/abs/2605.08703)] [[Project](https://rewardharness.com/)] [[Code](https://github.com/TIGER-AI-Lab/RewardHarness)]
     * (arXiv preprint 2026) [🖼️ Aesthetic Dataset] **Moonworks Lunara Aesthetic Dataset**, Yan Wang et al. [[Paper](https://arxiv.org/abs/2601.07941)] [[Dataset](https://huggingface.co/datasets/moonworks/lunara-aesthetic)] 
     * (arXiv preprint 2026) [📸 Variation Dataset] **Moonworks Lunara Aesthetic II: An Image Variation Dataset** Yan Wang et al. [[Paper](https://arxiv.org/abs/2602.01666)] [[Dataset](https://huggingface.co/datasets/moonworks/lunara-aesthetic-image-variations)] 
     * (arXiv preprint 2025) [💬 Differentiable Object Counting] **YOLO-Count: Differentiable Object Counting for Text-to-Image Generation**, Guanning Zeng et al.  [[Paper](https://arxiv.org/abs/2508.00728)] 
